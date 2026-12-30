@@ -1,5 +1,18 @@
 [
   {
+    "runAt": "2026-12-30T03:11:16+00:00",
+    "status": "completed_with_warnings",
+    "sourcesChecked": 15,
+    "registryOnlySources": 27,
+    "newCandidates": 1,
+    "newContacts": 0,
+    "socialProfiles": 24,
+    "warnings": [
+      "canada-soccer: HTTP Error 403: Forbidden",
+      "teamwork-online: HTTP Error 403: Forbidden"
+    ]
+  },
+  {
     "runAt": "2026-11-27T04:40:54+00:00",
     "status": "completed",
     "sourcesChecked": 17,
@@ -302,21 +315,6 @@
       "fpf-portugal: HTTP Error 403: Forbidden",
       "auckland-city: Remote end closed connection without response",
       "forge-fc: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>",
-      "philippines-fa: HTTP Error 403: Forbidden",
-      "indonesia-fa: HTTP Error 403: Forbidden"
-    ]
-  },
-  {
-    "runAt": "2026-07-24T02:04:09+00:00",
-    "status": "completed_with_warnings",
-    "sourcesChecked": 16,
-    "registryOnlySources": 24,
-    "newCandidates": 0,
-    "newContacts": 0,
-    "socialProfiles": 24,
-    "warnings": [
-      "fpf-portugal: HTTP Error 403: Forbidden",
-      "forge-fc: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>",
       "philippines-fa: HTTP Error 403: Forbidden",
       "indonesia-fa: HTTP Error 403: Forbidden"
     ]
