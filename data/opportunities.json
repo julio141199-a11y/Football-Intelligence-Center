@@ -1,5 +1,22 @@
 [
   {
+    "id": "opportunity-848965dd8df0379d",
+    "status": "To Verify",
+    "role": "Head Coach",
+    "eventType": "Coach Change",
+    "country": "International",
+    "region": "International",
+    "organisation": "BBC Sport Football",
+    "title": "Oxford appoint Appleton as interim head coach",
+    "sourceUrl": "https://www.bbc.com/sport/football/articles/c6899g1g44zpo",
+    "sourceType": "trusted-news",
+    "official": false,
+    "careerPriority": "Monitor",
+    "licenceNote": "Target role detected; team level and licence fit require verification.",
+    "detectedAt": "2026-12-31T16:55:18+00:00",
+    "lastVerified": "Needs verification"
+  },
+  {
     "id": "opportunity-e11266733db409f3",
     "status": "To Verify",
     "role": "Head Coach",

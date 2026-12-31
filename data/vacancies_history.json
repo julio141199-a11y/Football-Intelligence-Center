@@ -481,5 +481,42 @@
       "updated_at": "2026-12-30T03:11:57+00:00",
       "source_hash": "9a192b3bd2b7703113da5fc5a3f7812455b96c76e5ec5d7460ab926a32f54913"
     }
+  },
+  {
+    "vacancy_id": "vacancy-13dfe41d94ce3133",
+    "action": "CREATED",
+    "at": "2026-12-31T16:56:00+00:00",
+    "after": {
+      "id": "vacancy-13dfe41d94ce3133",
+      "role": "Head Coach",
+      "organization": "BBC Sport Football",
+      "country": "International",
+      "region": "International",
+      "team_gender": "",
+      "team_level": "",
+      "league": "",
+      "source_type": "trusted-news",
+      "official_source_url": "https://www.bbc.com/sport/football/articles/c6899g1g44zpo",
+      "application_url": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "posted_date": "2026-12-31",
+      "deadline": "",
+      "licence_requirement": "Target role detected; team level and licence fit require verification.",
+      "language_requirement": "",
+      "contract_type": "",
+      "salary": "",
+      "housing": "",
+      "visa": "",
+      "flights": "",
+      "status": "UNVERIFIED",
+      "accuracy_level": "",
+      "fit_score": "",
+      "fit_assessment": "Target role detected; team level and licence fit require verification.",
+      "last_checked": "2027-01-01",
+      "created_at": "2026-12-31T16:56:00+00:00",
+      "updated_at": "2026-12-31T16:56:00+00:00",
+      "source_hash": "2f0984615b2813cbf20aa18bc289ade652932cf5718f265adf2275180ad0da1b"
+    }
   }
 ]
